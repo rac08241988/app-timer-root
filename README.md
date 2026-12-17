@@ -1,6 +1,6 @@
 # App Timer Root
 
-> This app allows you to embed into Android via root the ability to disable and enable apps for a certain amount of time you choose. Use example: A timeout. If your kid gets into trouble, set 2 hours of timeout from YouTube app and the app disappears. This uses magisk and root to be able to block reenabling the app, Reinstall after uninstall. Once the timer runs out, the app appears back exactly as it was before, no data lost.
+> This app allows you to embed into Android via root the ability to disable and enable apps for a certain amount of time you choose. Use example: A timeout. If your kid gets into trouble, set 2 hours of timeout from YouTube app and the app disappears. This uses magisk and root to be able to block reenabling the app, and stops attempts to reinstall after uninstalling. Once the timer runs out, the app appears back exactly as it was before, no data lost.
 
 
 Owner-controlled Android focus/timer tool for **rooted** devices with Magisk.
